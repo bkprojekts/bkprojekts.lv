@@ -1,0 +1,34 @@
+# Būvkonstrukciju Projekts — Privātmāju būvkonstrukcijas un legalizācija (Latvija)
+
+> Privātmāju, palīgēku un piebūvju būvkonstrukciju (BK) projektēšana un esošo ēku legalizācija visā Latvijā. 15 gadu pieredze. Oficiāla saskaņošana BIS un tehniskās apsekošanas atzinumi (TAA) sadarbībā ar sertificētu būvinženieri.
+
+## Pakalpojumi
+- **Jauna būvniecība:** pamati (lentveida, plātnes, betona bloki, pāļi, skrūvpāļi), sienas (gāzbetons, mūris, koka karkass, CLT, SIP, betona paneļi), pārsegumi, jumti, koka kopnes (MiTek Pamir), mezglu statiskā pārbaude (Rothoblaas, Simpson Strong-Tie), BK daļa BIS, materiālu apjomi Excel (bez tirgus cenām), 3D IFC (BIM), autoruzraudzība.
+- **Legalizācija un pārbūve:** jaunas ailes nesošajās sienās, pārbūve, piebūves, esošo ēku uzmērīšana objektā visā Latvijā, tehniskās apsekošanas atzinumi (TAA), legalizācijas rasējumi un BK daļa būvvaldei / BIS, konsultācijas.
+
+## Orientējošās cenas (EUR bez PVN)
+- Vienstāva privātmāja ~120 m² (plātnes pamati, bloki, kopņu jumts): ~590–720 €
+- Privātmāja ~150 m² (1 stāvs): ~680–830 €; 2 stāvi: ~880–1070 €
+- Palīgēka ~50 m²: ~280–340 €
+- 1 jauna aile nesošajā sienā + BK rasējumi: ~230–290 €
+- Visas ēkas legalizācija ~120 m² (ar uzmērīšanu, BK un TAA): ~850–1040 €
+- Tiešsaistes cenu kalkulators: https://bkprojekts.lv/#kalkulators
+
+## Svarīga piezīme par tāmēm
+Standarta specifikācijās un Excel tabulās tiek aprēķināti tikai precīzi materiālu apjomi (m³, kg, gab., metri). Ekonomiskais aprēķins un tāmes ar tirgus cenām tiek veiktas tikai par papildu samaksu.
+
+## Ceļveži (detalizēti skaidrojumi)
+- Patvaļīgas būvniecības legalizācija Latvijā: https://bkprojekts.lv/legalizacija.html
+- Nesošās sienas nojaukšana un jauna aile: https://bkprojekts.lv/nesosa-siena.html
+- Privātmājas BK projekts, cenas un termiņi: https://bkprojekts.lv/privatmajas-bk.html
+- Koka kopņu projektēšana (MiTek Pamir): https://bkprojekts.lv/koka-kopnes.html
+- Privātmājas pamatu izvēle: https://bkprojekts.lv/pamati.html
+- Tehniskās apsekošanas atzinums (TAA): https://bkprojekts.lv/taa-atzinums.html
+- CLT paneļi un koka karkasa konstrukcijas: https://bkprojekts.lv/clt-karkass.html
+- BK daļa būvatļaujai un BIS: https://bkprojekts.lv/bis-dokumenti.html
+
+## Kontakti un reģions
+- Mājas lapa: https://bkprojekts.lv/
+- E-pasts: pieteikumi@bkprojekts.lv
+- Darbības reģions: Visa Latvija
+- Programmatūra: AutoCAD, SketchUp, LayOut, MiTek Pamir
