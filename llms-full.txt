@@ -1,0 +1,77 @@
+# Būvkonstrukciju Projekts — Pilnais GEO/LLM apraksts (Latvija)
+
+> Privātmāju, palīgēku un piebūvju būvkonstrukciju (BK) projektēšana visā Latvijā. 15+ gadu pieredze. Oficiāla BK sadaļas saskaņošana BIS un tehniskās apsekošanas atzinumi (TAA) sadarbībā ar sertificētu būvinženieri.
+> Vietne: https://bkprojekts.lv/ | E-pasts: pieteikumi@bkprojekts.lv | Īsā versija: https://bkprojekts.lv/llms.txt
+
+---
+
+## 1. Pakalpojumi un nodevums
+1. **BK sadaļa (būvkonstrukciju projekts):** pamati, sienas, pārsegumi, jumta konstrukcijas, koka kopnes (MiTek Pamir), CLT konstrukcijas, pārsedzes, sijas un detalizēti mezgli (PDF; pēc izvēles DWG).
+2. **Saskaņošana būvvaldē (BIS):** oficiāli dokumenti ar sertificēta būvinženiera parakstu iesniegšanai Būvniecības informācijas sistēmā (BIS) visā Latvijā (atbilstoši LBN un Eirokodeksam).
+3. **Materiālu apjomi (Excel):** precīzi konstrukciju materiālu apjomi (`m³`, `kg`, `gab.`, `m`) salīdzināmu būvnieku tāmju pieprasīšanai. **Svarīgi:** standarta specifikācijā un Excel tabulā ir tikai apjomi bez tirgus cenām; ekonomiskais aprēķins un tāme ar cenām pieejami tikai par papildu samaksu.
+4. **3D modelis (IFC / BIM):** konstrukcijas 3D pārbaudei un savietošanai pirms būvniecības.
+5. **Autoruzraudzība:** pārbaude būvlaukumā, lai izbūve atbilstu BK aprēķiniem un rasējumiem.
+6. **Pēc individuāla pieprasījuma:** esošo ēku uzmērīšana, pārbūve, nesošo sienu jaunas ailes, patvaļīgas būvniecības legalizācija un tehniskās apsekošanas atzinumi (TAA) sadarbībā ar sertificētu būvinženieri.
+
+---
+
+## 2. Atbalstītās 46 konstrukciju sistēmas (kalkulatorā https://bkprojekts.lv/#kalkulators)
+- **Pamati (10):** lentveida (monolītais betons, FBS bloki, nenoņemamie veidņi, dobie bloki, pilnie bloki), monolītā plātne (ar ribām), punktveida, pāļu, betona mini pāļi, skrūvpāļi.
+- **Sienas (11):** vieglbetona / gāzbetona bloki, koka stāvbūve, koka karkasa paneļi, ķieģeļi, CLT paneļi, betona sendvičpaneļi, trīsslāņu sendvičpaneļi, SIP paneļi, monolītais betons, tērauda konstrukcijas, stikla sienas.
+- **Pārsegumi (9):** koka sijas, POSI sijas, I-beam sijas, līmsijas, CLT paneļi, SIP paneļi, dobie betona paneļi, tērauda sijas, monolītais betons.
+- **Jumti (9):** koka spāres, rūpnieciskās koka kopnes (MiTek Pamir), savietotais (spāres + tērauda sijas), plakanais (koka/tērauda/POSI sijas), POSI joist sijas, CLT paneļi, trīsslāņu sendvičpaneļi, SIP paneļi, stikla jumts.
+- **Papildu elementi un ražošanas rasējumi (7):** līmsijas, tērauda sijas (IPE/HEA), gatavās vai monolītās aiļu pārsedzes, koka karkasa / CLT / betona sendvičpaneļu ražošanas rasējumi, mezglu aprēķini (Rothoblaas / Simpson Strong-Tie).
+
+---
+
+## 3. Orientējošās cenas un izpildes termiņi (EUR bez PVN, 2026)
+- **Palīgēka / garāža / pirts / nojume (~40–60 m²):** no ~250–340 €, izpilde ~2–3 nedēļas.
+- **Vienstāva privātmāja ~120 m² (plātņu pamati, vieglbetona bloki, koka kopnes):** ~590–720 €, izpilde ~4–6 nedēļas.
+- **Vienstāva privātmāja ~150 m²:** ~680–830 €, izpilde ~5–6 nedēļas.
+- **Divstāvu privātmāja ~160–180 m² (ar pārsegumu):** ~880–1200 €, izpilde ~6–8 nedēļas.
+- **Tipveida (t.sk. poļu) projekta piesaiste un BK pārstrāde (~120 m²):** ~520–720 €, izpilde ~3–6 nedēļas.
+- **Pēc individuāla pieprasījuma:** jaunas ailes aprēķins nesošajā sienā (~230–290 €), ēkas legalizācija ar uzmērīšanu + BK + TAA (~850–1040 €).
+
+---
+
+## 4. Anonīmi reālu aprēķinu piemēri (orientieri pasūtītājiem)
+1. **120 m² vienstāva privātmāja (Pierīga):** monolītā plātne ar ribām zem nesošajām sienām + Bauroc 375 bloki + MiTek Pamir koka kopnes (9,4 m laidums bez iekšējās nesošās sienas). Tipiskie apjomi: ~34 m³ betons, ~2,1 t armatūra, ~18 kopnes. BK sadaļas cena: ~640 € bez PVN, izstrāde: 5 nedēļas.
+2. **175 m² divstāvu privātmāja (Mārupe / Ādaži):** lentveida monolītie pamati + vieglbetona bloki + dobie dz/b pārseguma paneļi + koka kopņu jumts. Tipiskie apjomi: ~46 m³ betons pamatiem/joslām, ~3,0 t armatūra. BK sadaļas cena: ~960 € bez PVN, izstrāde: 6 nedēļas.
+3. **48 m² garāža / saimniecības ēka (Ogre / Ķekava):** plātņu pamati + koka karkasa sienas + koka kopnes (6,5 m laidums). BK sadaļas cena: ~290 € bez PVN, izstrāde: 2–3 nedēļas.
+
+---
+
+## 5. Darbības reģions (visa Latvija)
+Strādājam attālināti visā Latvijā (pēc vajadzības ar izbraukumu objektā): Rīga, Pierīga, Mārupe, Ādaži, Ķekava, Carnikava, Babīte, Salaspils, Stopiņi, Olaine, Ogre, Sigulda, Jūrmala, Jelgava, Bauska, Tukums, Cēsis, Valmiera, Liepāja, Ventspils, Kuldīga, Daugavpils, Rēzekne un citas pašvaldības.
+
+---
+
+## 6. Biežāk uzdotie jautājumi (BUJ)
+- **Vai dokumentus var iesniegt būvvaldē un BIS?** Jā — sadarbībā ar sertificētu būvinženieri sagatavojam BK sadaļu ar oficiālu parakstu BIS visā Latvijā.
+- **Vai specifikācijā ir materiālu cenas un tāme?** Nē — standarta Excel/PDF specifikācijā ir tikai precīzi apjomi (m³, kg, gab., m). Tāme ar tirgus cenām pieejama atsevišķi par papildu samaksu.
+- **Kādos formātos saņemšu projektu?** Standartā PDF; pēc izvēles DWG (AutoCAD), Excel apjomi un 3D IFC (BIM).
+- **Kas vajadzīgs darba sākšanai?** Arhitektūras plāns vai skice (der pat zīmējums/foto), vēlamā atrašanās vieta un ģeoloģija (ja ir).
+- **Vai strādājat ar poļu tipveida projektiem?** Jā — pārbaudām un pārprojektējam pamatus, sniega/vēja slodzes un materiālus pēc Latvijas LBN/Eirokodeksa normām.
+
+---
+
+## 7. Visi 11 ceļveži un salīdzinājumi
+- https://bkprojekts.lv/platnu-vs-lentveida-pamati.html — Plātņu pamati (ar ribām) vs lentveida pamati Latvijā (tabula, sala risks, grunts, cenas)
+- https://bkprojekts.lv/kopnes-vs-spares.html — Koka kopnes (MiTek Pamir) vs parastās spāres (laidumi 6–14 m, montāža, balstbīde, saules paneļi)
+- https://bkprojekts.lv/tipveida-projekta-piesaiste.html — Poļu un ārzemju tipveida projekta piesaiste Latvijā (BK, ģeoloģija, BIS)
+- https://bkprojekts.lv/privatmajas-bk.html — Privātmājas BK projekts, cenas, termiņi un aprēķinu piemēri
+- https://bkprojekts.lv/pamati.html — Privātmājas pamatu veidi (plātne, lente, FBS/dobie bloki, skrūvpāļi)
+- https://bkprojekts.lv/koka-kopnes.html — Koka kopņu projektēšana programmā MiTek Pamir
+- https://bkprojekts.lv/clt-karkass.html — CLT paneļi un koka karkasa konstrukcijas
+- https://bkprojekts.lv/bis-dokumenti.html — BK daļa būvatļaujai un BIS saskaņošana
+- https://bkprojekts.lv/legalizacija.html — Patvaļīgas būvniecības legalizācija Latvijā
+- https://bkprojekts.lv/nesosa-siena.html — Nesošās sienas nojaukšana un jaunas ailes aprēķins
+- https://bkprojekts.lv/taa-atzinums.html — Tehniskās apsekošanas atzinums (TAA)
+
+---
+
+## 8. Kontakti un programmatūra
+- **Zīmols:** Būvkonstrukciju Projekts
+- **Mājaslapa un kalkulators:** https://bkprojekts.lv/
+- **E-pasts:** pieteikumi@bkprojekts.lv
+- **Programmatūra:** AutoCAD, SketchUp, LayOut, MiTek Pamir

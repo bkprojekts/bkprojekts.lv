@@ -13,18 +13,60 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=13">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Privātmājas būvkonstrukciju (BK) projekts: kas ietilpst, cenas un termiņi",
-    "author": { "@type": "Organization", "name": "Būvkonstrukciju Projekts", "url": "https://bkprojekts.lv/" },
-    "publisher": { "@type": "Organization", "name": "Būvkonstrukciju Projekts", "url": "https://bkprojekts.lv/" },
-    "datePublished": "2026-12-15",
-    "inLanguage": "lv",
-    "mainEntityOfPage": "https://bkprojekts.lv/privatmajas-bk.html"
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Privātmājas būvkonstrukciju (BK) projekts: kas ietilpst, cenas un termiņi",
+      "author": {
+        "@type": "Organization",
+        "name": "Būvkonstrukciju Projekts",
+        "url": "https://bkprojekts.lv/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Būvkonstrukciju Projekts",
+        "url": "https://bkprojekts.lv/"
+      },
+      "datePublished": "2026-12-15",
+      "inLanguage": "lv",
+      "mainEntityOfPage": "https://bkprojekts.lv/privatmajas-bk.html",
+      "dateModified": "2026-12-16"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Cik maksā 120 m² privātmājas būvkonstrukciju (BK) projekts Latvijā?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vienstāva privātmājai ap 120 m² (monolītā plātne ar ribām, vieglbetona bloki, koka kopnes) pilna BK sadaļa orientējoši maksā 590–720 € bez PVN, izstrādes laiks ~4–6 nedēļas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vai BK projektā ietilpst materiālu apjomi un tāme?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standarta BK specifikācijā un Excel tabulā tiek doti precīzi materiālu apjomi (betona m³, stiegrojuma kg, kokmateriāli, gab.), bet bez tirgus cenām. Ekonomiskais aprēķins un tāme ar cenām pieejami atsevišķi par papildu samaksu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kādos reģionos izstrādājat privātmāju BK projektus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Strādājam visā Latvijā (Rīga, Pierīga, Mārupe, Ādaži, Ķekava, Ogre, Sigulda, Jūrmala, Jelgava, Cēsis, Valmiera, Liepāja, Ventspils u.c.), dokumentus saskaņojot BIS sadarbībā ar sertificētu būvinženieri."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -57,6 +99,7 @@
     </ul>
 
     <h2>2. Orientējošās cenas un termiņi (bez PVN)</h2>
+    <div class="tbl-wrap">
     <table class="price-tbl">
       <thead><tr><th>Objekts</th><th>Orientējošā cena</th><th>Termiņš</th></tr></thead>
       <tbody>
@@ -66,8 +109,21 @@
         <tr><td>Divstāvu privātmāja ~150 m²</td><td>880 – 1 070 €</td><td>~6–8 nedēļas</td></tr>
       </tbody>
     </table>
+    </div>
 
-    <h2>3. Failu formāti un BIS</h2>
+    <h2>3. Reāli anonīmi aprēķinu piemēri (orientieri 2026)</h2>
+    <div class="tbl-wrap">
+      <table class="price-tbl">
+        <thead><tr><th>Piemērs (reģions)</th><th>Konstrukcija</th><th>Tipiskie apjomi</th><th>BK cena / laiks</th></tr></thead>
+        <tbody>
+          <tr><td><b>120 m² vienstāva māja</b> (Pierīga)</td><td>Monolītā plātne ar ribām + gāzbetons 375 mm + MiTek kopnes (9,4 m laidums)</td><td>~34 m³ betons, ~2,1 t armatūra, ~18 kopnes</td><td>~640 € · 5 ned.</td></tr>
+          <tr><td><b>175 m² divstāvu māja</b> (Mārupe / Ādaži)</td><td>Lentveida monolītie pamati + bloki + dobie dz/b paneļi + kopņu jumts</td><td>~46 m³ betons, ~3,0 t armatūra</td><td>~960 € · 6 ned.</td></tr>
+          <tr><td><b>48 m² garāža / palīgēka</b> (Ogre / Ķekava)</td><td>Plātņu pamati + koka karkasa sienas + koka kopnes (6,5 m laidums)</td><td>~11 m³ betons, ~0,6 t armatūra</td><td>~290 € · 2–3 ned.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>4. Failu formāti un BIS</h2>
     <p>Standartā nododam <b>PDF</b> rasējumus. Pēc izvēles pievienojam <b>DWG</b> (AutoCAD), <b>Excel</b> materiālu apjomus un <b>IFC</b> 3D modeli. Oficiālu BK parakstu iesniegšanai <b>BIS</b> nodrošinām sadarbībā ar sertificētu būvinženieri.</p>
   </article>
 
