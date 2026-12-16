@@ -17,15 +17,18 @@
 ## Svarīga piezīme par tāmēm
 Standarta specifikācijās un Excel tabulās tiek aprēķināti tikai precīzi materiālu apjomi (m³, kg, gab., metri). Ekonomiskais aprēķins un tāmes ar tirgus cenām tiek veiktas tikai par papildu samaksu.
 
-## Ceļveži (detalizēti skaidrojumi)
-- Patvaļīgas būvniecības legalizācija Latvijā: https://bkprojekts.lv/legalizacija.html
-- Nesošās sienas nojaukšana un jauna aile: https://bkprojekts.lv/nesosa-siena.html
+## Ceļveži (detalizēti skaidrojumi un salīdzinājumi)
+- Plātņu pamati vs lentveida pamati Latvijā (ribas uz leju, grunts, cenas): https://bkprojekts.lv/platnu-vs-lentveida-pamati.html
+- Koka kopnes (MiTek Pamir) vs parastās spāres (laidumi, montāža, balstbīde): https://bkprojekts.lv/kopnes-vs-spares.html
+- Poļu un ārzemju tipveida projekta piesaiste Latvijā (BK, ģeoloģija, BIS): https://bkprojekts.lv/tipveida-projekta-piesaiste.html
 - Privātmājas BK projekts, cenas un termiņi: https://bkprojekts.lv/privatmajas-bk.html
-- Koka kopņu projektēšana (MiTek Pamir): https://bkprojekts.lv/koka-kopnes.html
 - Privātmājas pamatu izvēle: https://bkprojekts.lv/pamati.html
-- Tehniskās apsekošanas atzinums (TAA): https://bkprojekts.lv/taa-atzinums.html
+- Koka kopņu projektēšana (MiTek Pamir): https://bkprojekts.lv/koka-kopnes.html
 - CLT paneļi un koka karkasa konstrukcijas: https://bkprojekts.lv/clt-karkass.html
 - BK daļa būvatļaujai un BIS: https://bkprojekts.lv/bis-dokumenti.html
+- Patvaļīgas būvniecības legalizācija Latvijā: https://bkprojekts.lv/legalizacija.html
+- Nesošās sienas nojaukšana un jauna aile: https://bkprojekts.lv/nesosa-siena.html
+- Tehniskās apsekošanas atzinums (TAA): https://bkprojekts.lv/taa-atzinums.html
 
 ## Kontakti un reģions
 - Mājas lapa: https://bkprojekts.lv/
