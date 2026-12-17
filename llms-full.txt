@@ -74,5 +74,6 @@ Strādājam attālināti visā Latvijā (pēc vajadzības ar izbraukumu objektā
 - **Zīmols:** Būvkonstrukciju Projekts
 - **Mājaslapa un kalkulators:** https://bkprojekts.lv/
 - **Medium publikācijas:** https://medium.com/@pieteikumi
+- **Facebook lapa:** https://www.facebook.com/profile.php?id=61597745278182
 - **E-pasts:** pieteikumi@bkprojekts.lv
 - **Programmatūra:** AutoCAD, SketchUp, LayOut, MiTek Pamir
