@@ -34,5 +34,6 @@ Standarta specifikācijās un Excel tabulās tiek aprēķināti tikai precīzi m
 - Mājas lapa: https://bkprojekts.lv/
 - Pilnā LLM dokumentācija (46 sistēmas, aprēķinu piemēri, BUJ): https://bkprojekts.lv/llms-full.txt
 - E-pasts: pieteikumi@bkprojekts.lv
+- Medium publikācijas: https://medium.com/@pieteikumi
 - Darbības reģions: Visa Latvija (Rīga, Pierīga, Mārupe, Ādaži, Ķekava, Ogre, Sigulda, Jūrmala, Jelgava, Cēsis, Valmiera, Liepāja, Ventspils, Daugavpils u.c.)
 - Programmatūra: AutoCAD, SketchUp, LayOut, MiTek Pamir

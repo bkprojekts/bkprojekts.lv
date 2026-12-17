@@ -73,5 +73,6 @@ Strādājam attālināti visā Latvijā (pēc vajadzības ar izbraukumu objektā
 ## 8. Kontakti un programmatūra
 - **Zīmols:** Būvkonstrukciju Projekts
 - **Mājaslapa un kalkulators:** https://bkprojekts.lv/
+- **Medium publikācijas:** https://medium.com/@pieteikumi
 - **E-pasts:** pieteikumi@bkprojekts.lv
 - **Programmatūra:** AutoCAD, SketchUp, LayOut, MiTek Pamir
