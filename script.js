@@ -399,7 +399,7 @@ window.addEventListener('scroll', () => {
   zoomControllers.forEach(c => { if (c.getRatio() > 0 && y > c.getStartY() + 100) c.reset(); });
 }, { passive: true });
 
-// Kontaktforma — FormSubmit (bez maksas, ar faila pielikumu tieši uz pieteikumi@bkprojekts.lv)
+// Kontaktforma — Cloudflare Worker + Resend (pieteikums + 5 MB pielikums uz pieteikumi@bkprojekts.lv un auto-atbilde klientam)
 const formStatus = document.getElementById('formStatus');
 const contactSubmit = document.getElementById('contactSubmit');
 
@@ -431,45 +431,23 @@ contactForm.addEventListener('submit', async e => {
     }
 
     const fd = new FormData();
-    fd.append('_subject', `Būvkonstrukciju Projekts — ${f.project_name.value} (${f.type.value})`);
-    fd.append('_captcha', 'false');
-    fd.append('_template', 'table');
+    fd.append('project_name', f.project_name.value.trim());
+    fd.append('name', f.name.value.trim());
     fd.append('email', f.email.value.trim());
-    fd.append('Projekts', f.project_name.value);
-    fd.append('Vārds', f.name.value);
-    if (f.phone.value.trim()) fd.append('Tālrunis', f.phone.value.trim());
-    fd.append('Objekta veids', f.type.value);
-    if (f.client_notes.value.trim()) fd.append('Klienta apraksts', f.client_notes.value.trim());
-    fd.append('Kalkulators', f.message.value);
+    if (f.phone.value.trim()) fd.append('phone', f.phone.value.trim());
+    fd.append('type', f.type.value);
+    if (f.client_notes.value.trim()) fd.append('client_notes', f.client_notes.value.trim());
+    fd.append('message', f.message.value);
     if (hasFile) fd.append('attachment', fileInput.files[0]);
 
-    const res = await fetch('https://formsubmit.co/ajax/pieteikumi@bkprojekts.lv', {
+    const res = await fetch('https://bkprojekts-form.pieteikumi.workers.dev', {
       method: 'POST',
       headers: { Accept: 'application/json' },
       body: fd,
     });
-    const data = await res.json();
-    if (res.ok && (data.success === 'true' || data.success === true)) {
-      let autoSent = false;
-      try {
-        const autoRes = await fetch('https://api.emailjs.com/api/v1.0/email/send', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            service_id: 'service_hk85ydh',
-            template_id: 'template_ahkx2bs',
-            user_id: 'EBUxRAChuGR5DcX1y',
-            template_params: {
-              to_email: f.email.value.trim(),
-              client_name: f.name.value.trim() || 'klient',
-              project_name: f.project_name.value.trim() || 'Jūsu projekts',
-            },
-          }),
-        });
-        autoSent = autoRes.ok;
-      } catch {}
-
-      formStatus.textContent = autoSent
+    const data = await res.json().catch(() => ({}));
+    if (res.ok && data.ok) {
+      formStatus.textContent = data.autoReply
         ? '✓ Pieprasījums saņemts! Apstiprinājums nosūtīts uz Tavu e-pastu — atbildēsim 1–2 darba dienu laikā.'
         : '✓ Pieprasījums saņemts! Atbildēsim 1–2 darba dienu laikā.';
       f.project_name.value = '';
@@ -480,7 +458,7 @@ contactForm.addEventListener('submit', async e => {
       fileInput.value = '';
       fileLabel.textContent = '+ Izvēlēties failu no datora vai telefona';
     } else {
-      throw new Error(data.message || 'Kļūda');
+      throw new Error(data.error || 'Kļūda');
     }
   } catch {
     formStatus.classList.add('err');
