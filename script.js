@@ -450,7 +450,7 @@ contactForm.addEventListener('submit', async e => {
     });
     const data = await res.json();
     if (res.ok && (data.success === 'true' || data.success === true)) {
-      formStatus.textContent = '✓ Pieprasījums nosūtīts! Apstiprinājums ceļā uz Tavu e-pastu — atbildēsim 1–2 darba dienu laikā.';
+      formStatus.textContent = '✓ Pieprasījums saņemts! Atbildēsim 1–2 darba dienu laikā.';
       f.project_name.value = '';
       f.name.value = '';
       f.email.value = '';
