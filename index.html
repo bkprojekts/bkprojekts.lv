@@ -563,17 +563,20 @@
 
           <div class="form-row">
             <label>Vārds<input type="text" name="name" required></label>
-            <label>E-pasts vai tālrunis<input type="text" name="contact" required></label>
+            <label>E-pasts<input type="email" name="email" required placeholder="vards@epasts.lv"></label>
           </div>
 
-          <label>Objekta veids
-            <select name="type">
-              <option>Privātmāja</option>
-              <option>Pirts / garāža / nojume</option>
-              <option>Piebūve</option>
-              <option>Esošas ēkas pārbūve / legalizācija</option>
-            </select>
-          </label>
+          <div class="form-row">
+            <label>Tālrunis (pēc izvēles)<input type="tel" name="phone" placeholder="+371 ..."></label>
+            <label>Objekta veids
+              <select name="type">
+                <option>Privātmāja</option>
+                <option>Pirts / garāža / nojume</option>
+                <option>Piebūve</option>
+                <option>Esošas ēkas pārbūve / legalizācija</option>
+              </select>
+            </label>
+          </div>
 
           <label>Pastāsti par projektu (vēlmes, esošā situācija, termiņš)
             <textarea name="client_notes" rows="4" placeholder="Kas jau ir gatavs (skice, arhitektūras plāns, ģeoloģija)? Kad plāno būvēt? Kādi ir galvenie jautājumi?"></textarea>
@@ -634,6 +637,6 @@
   <p class="lightbox-cap" id="lightboxCap"></p>
 </div>
 
-<script src="script.js?v=7"></script>
+<script src="script.js?v=8"></script>
 </body>
 </html>

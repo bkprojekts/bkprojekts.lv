@@ -423,7 +423,8 @@ contactForm.addEventListener('submit', async e => {
   try {
     if (isLocal) {
       const subject = encodeURIComponent(`Būvkonstrukciju Projekts — ${f.project_name.value}`);
-      const body = encodeURIComponent(`Vārds: ${f.name.value}\nKontakti: ${f.contact.value}\n\n${fullMessage}`);
+      const phoneLine = f.phone.value.trim() ? `\nTālrunis: ${f.phone.value.trim()}` : '';
+      const body = encodeURIComponent(`Vārds: ${f.name.value}\nE-pasts: ${f.email.value}${phoneLine}\n\n${fullMessage}`);
       window.location.href = `mailto:pieteikumi@bkprojekts.lv?subject=${subject}&body=${body}`;
       formStatus.textContent = '✓ Atvērta e-pasta programma.';
       return;
@@ -433,9 +434,10 @@ contactForm.addEventListener('submit', async e => {
     fd.append('_subject', `Būvkonstrukciju Projekts — ${f.project_name.value} (${f.type.value})`);
     fd.append('_captcha', 'false');
     fd.append('_template', 'table');
+    fd.append('email', f.email.value.trim());
     fd.append('Projekts', f.project_name.value);
     fd.append('Vārds', f.name.value);
-    fd.append('Kontakti', f.contact.value);
+    if (f.phone.value.trim()) fd.append('Tālrunis', f.phone.value.trim());
     fd.append('Objekta veids', f.type.value);
     if (f.client_notes.value.trim()) fd.append('Klienta apraksts', f.client_notes.value.trim());
     fd.append('Kalkulators', f.message.value);
@@ -448,10 +450,11 @@ contactForm.addEventListener('submit', async e => {
     });
     const data = await res.json();
     if (res.ok && (data.success === 'true' || data.success === true)) {
-      formStatus.textContent = '✓ Pieprasījums nosūtīts! Atbildēsim 1 darba dienas laikā.';
+      formStatus.textContent = '✓ Pieprasījums nosūtīts! Apstiprinājums ceļā uz Tavu e-pastu — atbildēsim 1–2 darba dienu laikā.';
       f.project_name.value = '';
       f.name.value = '';
-      f.contact.value = '';
+      f.email.value = '';
+      f.phone.value = '';
       f.client_notes.value = '';
       fileInput.value = '';
       fileLabel.textContent = '+ Izvēlēties failu no datora vai telefona';
