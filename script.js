@@ -450,7 +450,28 @@ contactForm.addEventListener('submit', async e => {
     });
     const data = await res.json();
     if (res.ok && (data.success === 'true' || data.success === true)) {
-      formStatus.textContent = '✓ Pieprasījums saņemts! Atbildēsim 1–2 darba dienu laikā.';
+      let autoSent = false;
+      try {
+        const autoRes = await fetch('https://api.emailjs.com/api/v1.0/email/send', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            service_id: 'service_hk85ydh',
+            template_id: 'template_ahkx2bs',
+            user_id: 'EBUxRAChuGR5DcX1y',
+            template_params: {
+              to_email: f.email.value.trim(),
+              client_name: f.name.value.trim() || 'klient',
+              project_name: f.project_name.value.trim() || 'Jūsu projekts',
+            },
+          }),
+        });
+        autoSent = autoRes.ok;
+      } catch {}
+
+      formStatus.textContent = autoSent
+        ? '✓ Pieprasījums saņemts! Apstiprinājums nosūtīts uz Tavu e-pastu — atbildēsim 1–2 darba dienu laikā.'
+        : '✓ Pieprasījums saņemts! Atbildēsim 1–2 darba dienu laikā.';
       f.project_name.value = '';
       f.name.value = '';
       f.email.value = '';
