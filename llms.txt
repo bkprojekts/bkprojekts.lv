@@ -36,5 +36,6 @@ Standarta specifikācijās un Excel tabulās tiek aprēķināti tikai precīzi m
 - E-pasts: pieteikumi@bkprojekts.lv
 - Medium publikācijas: https://medium.com/@pieteikumi
 - Facebook lapa: https://www.facebook.com/profile.php?id=61597745278182
+- LinkedIn lapa: https://www.linkedin.com/company/bkprojekts/
 - Darbības reģions: Visa Latvija (Rīga, Pierīga, Mārupe, Ādaži, Ķekava, Ogre, Sigulda, Jūrmala, Jelgava, Cēsis, Valmiera, Liepāja, Ventspils, Daugavpils u.c.)
 - Programmatūra: AutoCAD, SketchUp, LayOut, MiTek Pamir
